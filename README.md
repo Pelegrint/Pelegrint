@@ -1,23 +1,20 @@
-## Bem-vindo(a) ao meu perfil, sou o Iury!! 🎸
- <div>
-   <a href="https://github.com/pelegrint">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pelegrint&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pelegrint&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/python.svg">
-</div>
- 
-<br>
- 
-### Desenvolvedor Frontend em formação! Vamos trocar experiências. 🎲
- 
-<div> 
-  <a href="https://instagram.com/iury.kassio" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:iury.kassio@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/iurykassio" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+# Olá, eu sou o Iury Kassio 👋
+
+Desenvolvedor front-end júnior em Curitiba/PR. Crio sites institucionais e landing pages rápidas, bonitas no celular e prontas para receber clientes pelo WhatsApp.
+
+Sou acadêmico de Gestão de Recursos Humanos e trago a vivência de operações e liderança de equipes para a tecnologia: entendo o que o negócio precisa e entrego página simples, direta e sem complicação.
+
+## 🚀 Projetos em destaque
+
+- 💈 [Navalha & Estilo](https://pelegrint.github.io/site-institucional-barbearia/) — site institucional de barbearia com agendamento pelo WhatsApp · [código](https://github.com/Pelegrint/site-institucional-barbearia)
+- 📊 [ExcelRH](https://pelegrint.github.io/landing-page-excel-rh/) — landing page de curso com contador regressivo e formulário validado · [código](https://github.com/Pelegrint/landing-page-excel-rh)
+- 🎨 [Meu portfólio](https://pelegrint.github.io/portfolio/) — serviços, projetos e contato · [código](https://github.com/Pelegrint/portfolio)
+
+## 🛠️ O que eu faço
+
+- Sites institucionais completos, com botão de WhatsApp
+- Landing pages de captação, com formulário e FAQ
+- Ajustes de layout e responsividade para celular
+- Automações simples em Python
+
+## 💻 Tecnologias
